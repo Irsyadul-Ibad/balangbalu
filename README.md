@@ -50,12 +50,12 @@ Jangan jalankan `php artisan migrate:fresh` pada database yang berisi data penti
 
    DB_CONNECTION=oracle
    DB_HOST=127.0.0.1
-   DB_PORT=1521
-   DB_TNS=//127.0.0.1:1521/orclpdb
-   DB_DATABASE=orclpdb
-   DB_USERNAME=balang
-   DB_PASSWORD=kata_sandi_oracle
-   DB_CHARSET=AL32UTF8
+   DB_PORT=sesuaikan dengan port kalian
+   DB_TNS=isi dan sesuaikan
+   DB_DATABASE=sesuaikan dengan konfigurasi kalian
+   DB_USERNAME=sesuaikan
+   DB_PASSWORD=sesuaikan
+   DB_CHARSET=sesuaikan
    ```
 
    Sesuaikan host, port, service name, nama pengguna, dan kata sandi dengan instalasi Oracle Anda. Jangan commit file `.env` atau membagikan kata sandi database.
